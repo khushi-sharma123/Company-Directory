@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Google",
+    "location": "California, USA",
+    "industry": "Technology",
+    "website": "https://google.com"
+  },
+  {
+    "name": "Microsoft",
+    "location": "Washington, USA",
+    "industry": "Software",
+    "website": "https://microsoft.com"
+  },
+  {
+    "name": "Amazon",
+    "location": "Seattle, USA",
+    "industry": "E-Commerce",
+    "website": "https://amazon.com"
+  },
+  {
+    "name": "TCS",
+    "location": "Mumbai, India",
+    "industry": "IT Services",
+    "website": "https://tcs.com"
+  },
+  {
+    "name": "Infosys",
+    "location": "Bengaluru, India",
+    "industry": "IT Consulting",
+    "website": "https://infosys.com"
+  },
+  {
+    "name": "Meta",
+    "location": "California, USA",
+    "industry": "Social Media",
+    "website": "https://meta.com"
+  },
+  {
+    "name": "Netflix",
+    "location": "Los Gatos, USA",
+    "industry": "Entertainment",
+    "website": "https://netflix.com"
+  },
+  {
+    "name": "Salesforce",
+    "location": "San Francisco, USA",
+    "industry": "Cloud Software",
+    "website": "https://salesforce.com"
+  },
+  {
+    "name": "Shopify",
+    "location": "Ottawa, Canada",
+    "industry": "E-Commerce",
+    "website": "https://shopify.com"
+  },
+  {
+    "name": "Spotify",
+    "location": "Stockholm, Sweden",
+    "industry": "Music Streaming",
+    "website": "https://spotify.com"
+  },
+  {
+    "name": "Siemens",
+    "location": "Munich, Germany",
+    "industry": "Engineering",
+    "website": "https://siemens.com"
+  },
+  {
+    "name": "Samsung",
+    "location": "Seoul, South Korea",
+    "industry": "Electronics",
+    "website": "https://samsung.com"
+  },
+  {
+    "name": "NVIDIA",
+    "location": "Santa Clara, USA",
+    "industry": "Semiconductors",
+    "website": "https://nvidia.com"
+  },
+  {
+    "name": "Accenture",
+    "location": "Dublin, Ireland",
+    "industry": "Consulting",
+    "website": "https://accenture.com"
+  },
+  {
+    "name": "Adobe",
+    "location": "San Jose, USA",
+    "industry": "Creative Software",
+    "website": "https://adobe.com"
+  }
+]
